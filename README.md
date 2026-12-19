@@ -10,7 +10,7 @@ Sejam todos bem-vindos ao jogo Defesa do Rancho - Modo Minecraft!🐓🤠👍
 
 -Use seus super-poderes para defender e blidar a base do rancho!🧱🔫⚡
 
--Jogo na tela sensível ao toque e no teclado e mouse!📱⌨️🖱️
+-Jogue na tela sensível ao toque e no teclado e mouse!📱⌨️🖱️
 
 -Enfrente os mais lendários e malucos bosses de cada fase!🐓🐺👑
 
