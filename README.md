@@ -3,6 +3,7 @@
 Sejam todos bem-vindos ao jogo Defesa do Rancho - Modo Minecraft!🐓🤠👍
 
 •Que diacho é isso?
+
 -É um jogo que você tem que atirar em vários bichos diferentes para poder salvar e deixar seguro o Rancho Alegre da madrinha do Davi!👍🛡️🤖
 
 -Dirija nas pistas maneiras do minigame de carro! Aposte corrida com seus adversários e ganhe!🏆🏎️💨
