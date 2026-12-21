@@ -1,6 +1,7 @@
 # Defesa-do-Rancho---Modo-Minecraft
 
-Novo! [![Jogar no Navegador](https://shields.io🎮_JOGAR_NO_NAVEGADOR-2ea44f?style=for-the-badge)](https://sogner-zigart.github.io/Defesa-do-Rancho---Modo-Minecraft/)
+Novo! [![Jogar no Navegador](https://shields.io)]()
+
 
 
 
