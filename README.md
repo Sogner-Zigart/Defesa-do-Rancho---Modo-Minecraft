@@ -2,6 +2,7 @@
 
 [![Jogar no Navegador](https://img.shields.io/badge/JOGAR_NO_NAVEGADOR-2ea44f?style=for-the-badge)](https://sogner-zigart.github.io/Defesa-do-Rancho---Modo-Minecraft/)
 
+[![Baixar APK](https://img.shields.io/badge/BAIXAR_APK_ANDROID-0969da?style=for-the-badge)](https://github.com/Sogner-Zigart/Defesa-do-Rancho---Modo-Minecraft/raw/main/Defesa%20do%20Rancho_1.0.apk)
 
 Sejam todos bem-vindos ao jogo Defesa do Rancho - Modo Minecraft!🐓🤠👍
 
