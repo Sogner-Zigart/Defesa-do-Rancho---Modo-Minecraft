@@ -29,3 +29,27 @@ _Derrote os mais poderosos e inusitados bosses diferenciados!🧨👑☠️_
 _Defesa do Rancho - Modo Minecraft === Baixe agora de graça sem anúncios e aproveite!🎮🤑✔️_
 
 *Feito por: Google Gemini*
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+# Defesa-do-Rancho---3D
+
+Mas... está procurando uma versão em 3D? Também está disponível!🤔3️⃣🥳
+
+Aqui o negócio é diferente:
+
+- Enfrente novos bichos realistas!🐺🐗🧟‍♂️
+
+- Defenda a casa do rancho!🛡️🏡🗡️
+
+- Cenário iluminado e ultra-realista com sombreado! (simulação de RTX + Shader + PBR)🏞️🌲☀️
+
+- Controle o Tanque de Guerra para derrotar os inimigos!🚜🔫⚔️
+
+- Enfrente os novos bosses mais malucos!🐓🗡️🌽
+
+- Jogável pelo navegador e por .APK!⌨️🖱️📱
+
+- Defesa do Rancho - Modo Minecraft 3D - Mundo Aberto e Realista === Baixe agora de graça e aproveite sem anúncios e offline!🤑🎞️🕹️
+
+*Feito por: Google Gemini*
