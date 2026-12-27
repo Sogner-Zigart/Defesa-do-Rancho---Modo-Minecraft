@@ -32,6 +32,8 @@ _Defesa do Rancho - Modo Minecraft === Baixe agora de graça sem anúncios e apr
 
 *Feito por: Google Gemini*
 
+## 📸 Capturas de Tela
+
 ------------------------------------------------------------------------------------------------------------------------------------------------
 
 # Defesa-do-Rancho---3D
