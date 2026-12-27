@@ -4,7 +4,7 @@
 
 [![Baixar APK](https://img.shields.io/badge/BAIXAR_APK_ANDROID-0969da?style=for-the-badge)](https://github.com/Sogner-Zigart/Defesa-do-Rancho---Modo-Minecraft/raw/main/Defesa%20do%20Rancho_1.0.apk)
 
-[![Baixar APK V1.0](https://img.shields.io/badge/BAIXAR_APK_V1.0-8250df?style=for-the-badge)](https://github.com/Sogner-Zigart/Defesa-do-Rancho---Modo-Minecraft/releases/tag/Lan%C3%A7amentos)
+[![VER TODAS AS VERSÕES](https://img.shields.io/badge/VER_TODAS_AS_VERSOES-8250df?style=for-the-badge)](https://github.com/Sogner-Zigart/Defesa-do-Rancho---Modo-Minecraft/Defesa-do-Rancho---Modo-Minecraft/releases)
 
 Sejam todos bem-vindos ao jogo Defesa do Rancho - Modo Minecraft!🐓🤠👍
 
